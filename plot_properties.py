@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("vary_properties.csv")
+df = pd.read_csv("vary_properties_10000_2_10.csv")
 
 plt.figure()
 plt.plot(df["num_properties"], df["parallel_time"], marker='o', label="Parallel")
@@ -13,7 +13,7 @@ plt.title("Varying Number of Properties")
 plt.legend()
 plt.grid()
 
-plt.savefig("vary_properties.png")
+plt.savefig("vary_properties_10000_2_10.png")
 plt.show()
 
 
@@ -29,5 +29,5 @@ plt.title("Varying Properties (Log Scale)")
 plt.legend()
 plt.grid()
 
-plt.savefig("vary_properties_log.png")
+plt.savefig("vary_properties_log_10000_2_10.png")
 plt.show()

@@ -11,7 +11,7 @@ def generate_input(alphabet, length):
 def main():
     alphabet = ['a', 'b', 'c']
 
-    INPUT_SIZE = 1000
+    INPUT_SIZE = 10000
     property_counts = [2,3,4,5,6,7,8,9,10]
 
     sigma = generate_input(alphabet, INPUT_SIZE)
@@ -38,7 +38,7 @@ def main():
         })
 
     df = pd.DataFrame(results)
-    df.to_csv("vary_properties.csv", index=False)
+    df.to_csv("vary_properties_10000_2_10.csv", index=False)
 
     print("\nSaved to vary_properties.csv")
 
